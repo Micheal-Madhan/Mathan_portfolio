@@ -6,6 +6,7 @@ import About from './components/About.tsx';
 import Skills from './components/Skills.tsx';
 import Experience from './components/Experience.tsx';
 import Projects from './components/Projects.tsx';
+import Books from './components/Books.tsx';
 import Contact from './components/Contact.tsx';
 import Footer from './components/Footer.tsx';
 import AnimatedBackground from './components/AnimatedBackground.tsx';
@@ -56,6 +57,10 @@ const App: React.FC = () => {
         
         <section id="projects" className="py-24 bg-slate-900/40 backdrop-blur-sm reveal">
           <Projects />
+        </section>
+        
+        <section id="books" className="py-24 reveal">
+          <Books />
         </section>
         
         <section id="contact" className="py-24 reveal">

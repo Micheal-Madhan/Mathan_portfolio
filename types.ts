@@ -32,6 +32,15 @@ export interface Project {
   outcomes: string[];
 }
 
+export interface Book {
+  id: string;
+  title: string;
+  language?: string;
+  description?: string;
+  image: string;
+  purchaseUrl: string;
+}
+
 export interface PortfolioData {
   name: string;
   title: string;
@@ -42,6 +51,7 @@ export interface PortfolioData {
   skills: Skill[];
   experience: Experience[];
   projects: Project[];
+  books?: Book[];
   socials: {
     github: string;
     linkedin: string;

@@ -75,6 +75,16 @@ export const portfolioData: PortfolioData = {
       ]
     }
   ],
+  books: [
+    {
+      id: "ai-paarvaiyil-manithan",
+      title: "AI பார்வையில் மனிதன்: மனித மனதை பார்க்கும் ஒரு Machine-ன் உரையாடல் (Tamil Edition)",
+      language: "Tamil",
+      description: "AI பார்வையில் மனிதன் — மனித மனதை பார்க்கும் ஒரு Machine-ன் உரையாடல். (Tamil Edition)",
+      image: "/Asset/book-cover.jpg",
+      purchaseUrl: "https://amzn.in/d/03Rlt8p1"
+    }
+  ],
   projects: [
     {
       id: "tnsc-digital-banking",

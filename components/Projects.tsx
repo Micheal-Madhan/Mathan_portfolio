@@ -90,6 +90,31 @@ const ProjectCard: React.FC<{ project: Project; isExpanded: boolean; onToggle: (
               {project.description}
             </p>
 
+            {(project.demoUrl || project.repoUrl) && (
+              <div className="flex flex-wrap gap-3 mb-8">
+                {project.demoUrl && (
+                  <a
+                    href={project.demoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center px-5 py-3 rounded-full bg-cyan-500 text-slate-950 font-semibold text-sm uppercase tracking-[0.2em] transition hover:bg-cyan-400"
+                  >
+                    Buy Now
+                  </a>
+                )}
+                {project.repoUrl && (
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center px-5 py-3 rounded-full border border-slate-700 text-slate-300 font-semibold text-sm uppercase tracking-[0.2em] transition hover:border-cyan-400 hover:text-cyan-400"
+                  >
+                    View Link
+                  </a>
+                )}
+              </div>
+            )}
+
             <div className={`transition-all duration-700 ease-in-out ${
               isExpanded ? 'max-h-[1500px] opacity-100 mb-10' : 'max-h-0 opacity-0 pointer-events-none overflow-hidden'
             }`}>
@@ -163,9 +188,9 @@ const Projects: React.FC = () => {
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-bold uppercase tracking-widest mb-2">
           <Layers size={14} /> My Portfolio
         </div>
-        <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tight">Featured Projects</h2>
+        <h2 className="text-4xl md:text-6xl font-bold text-white tracking-tight">Featured Projects & Milestones</h2>
         <p className="text-slate-400 max-w-2xl text-lg">
-          Detailed case studies of technical contributions delivered for <span className="text-cyan-400 font-semibold">TCS</span> and <span className="text-cyan-400 font-semibold">Dedalus</span>.
+          Detailed case studies of technical contributions and notable achievements, including my published book.
         </p>
       </div>
 
