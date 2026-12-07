@@ -73,7 +73,7 @@ const Hero: React.FC = () => {
             </div>
             
             <div className="absolute bottom-4 -left-4 md:-left-12 bg-slate-900/90 backdrop-blur-md p-4 rounded-2xl border border-slate-800 shadow-2xl z-20 animate-float">
-              <span className="text-cyan-400 font-bold text-3xl">4+</span>
+              <span className="text-cyan-400 font-bold text-3xl">5+</span>
               <p className="text-[10px] text-slate-500 uppercase font-bold tracking-widest mt-1">Years Exp.</p>
             </div>
             <div className="absolute top-4 -right-4 md:-right-12 bg-slate-900/90 backdrop-blur-md p-4 rounded-2xl border border-slate-800 shadow-2xl z-20 animate-float" style={{ animationDelay: '1.5s' }}>

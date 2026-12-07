@@ -83,7 +83,7 @@ const About: React.FC = () => {
         {/* Highlight Stats */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 pt-12 border-t border-slate-800/50 reveal">
           {[
-            { label: 'Total Experience', value: '4+', color: 'text-cyan-400' },
+            { label: 'Total Experience', value: '5+', color: 'text-cyan-400' },
             { label: 'Migrations Done', value: '8+', color: 'text-indigo-400' },
             { label: 'Angular Versions', value: '12-19', color: 'text-emerald-400' },
             { label: 'Code Quality', value: '100%', color: 'text-rose-400' },
